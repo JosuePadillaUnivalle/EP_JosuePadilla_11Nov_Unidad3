@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Título -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sensores del Dispositivo"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="8dp" />
+
+        <!-- Acelerómetro -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ACELERÓMETRO"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:id="@+id/acel_x"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="X: 0.00"
+            android:textSize="14sp"
+            android:padding="4dp" />
+
+        <TextView
+            android:id="@+id/acel_y"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Y: 0.00"
+            android:textSize="14sp"
+            android:padding="4dp" />
+
+        <TextView
+            android:id="@+id/acel_z"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Z: 0.00"
+            android:textSize="14sp"
+            android:padding="4dp" />
+
+        <!-- Giroscopio -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="GIROSCOPIO"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:id="@+id/giro_x"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="X: 0.00"
+            android:textSize="14sp"
+            android:padding="4dp" />
+
+        <TextView
+            android:id="@+id/giro_y"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Y: 0.00"
+            android:textSize="14sp"
+            android:padding="4dp" />
+
+        <TextView
+            android:id="@+id/giro_z"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Z: 0.00"
+            android:textSize="14sp"
+            android:padding="4dp" />
+
+        <!-- Tipo de Movimiento -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TIPO DE MOVIMIENTO"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tipo_movimiento"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Suave"
+            android:textSize="14sp"
+            android:textColor="#4CAF50"
+            android:padding="8dp"
+            android:background="#E8F5E9" />
+
+        <!-- Estadísticas del Historial -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ESTADÍSTICAS (Últimos 10 valores)"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:id="@+id/promedio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Promedio: X:0.00 Y:0.00 Z:0.00"
+            android:textSize="12sp"
+            android:padding="4dp" />
+
+        <TextView
+            android:id="@+id/maximo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Máximo: X:0.00 Y:0.00 Z:0.00"
+            android:textSize="12sp"
+            android:padding="4dp" />
+
+        <TextView
+            android:id="@+id/minimo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mínimo: X:0.00 Y:0.00 Z:0.00"
+            android:textSize="12sp"
+            android:padding="4dp" />
+
+        <TextView
+            android:id="@+id/contador_bruscos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Movimientos Bruscos: 0"
+            android:textSize="12sp"
+            android:padding="4dp"
+            android:textColor="#F44336" />
+
+        <!-- Alerta de Zona de Riesgo -->
+        <TextView
+            android:id="@+id/alerta_zona"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="14sp"
+            android:textColor="#FF5722"
+            android:textStyle="bold"
+            android:padding="8dp"
+            android:background="#FFEBEE"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+</ScrollView>
+
+
